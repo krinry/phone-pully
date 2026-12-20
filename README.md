@@ -6,7 +6,7 @@
 [![Android: Kotlin](https://img.shields.io/badge/Android-Kotlin%20%2B%20Compose-7F52FF?logo=kotlin&logoColor=white)](https://developer.android.com/kotlin)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-**Open-source, self-hosted parental control and Android mobile device management (MDM) platform** built on **Cloudflare Workers** and a **native Kotlin Android agent** — with **zero Firebase dependencies**.
+**Open-source, self-hosted parental control and Android mobile device management (MDM) platform** built on **Cloudflare Workers** and a **native Kotlin Android agent** — with optional **FCM wakeup push** support planned on the roadmap.
 
 Deploy the entire backend and parent web dashboard on a single Cloudflare Worker origin (Hono, D1, Durable Objects with WebSocket Hibernation, R2, Static Assets, Cron Triggers, and optional Cloudflare Realtime SFU/TURN for live WebRTC streaming).
 
