@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "phone-pully",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-19",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": { "R2_BUCKET_NAME": "phone-pully-media" },
+  "r2_buckets": [{ "binding": "MEDIA_BUCKET", "bucket_name": "phone-pully-media" }],
+  "durable_objects": { "bindings": [{ "name": "DEVICE_HUB", "class_name": "DeviceHubDO" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DeviceHubDO"] }],
+  "triggers": { "crons": ["0 3 * * *"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "phone-pully-db", "database_id": "replace-before-deploy", "migrations_dir": "drizzle" }]
+}

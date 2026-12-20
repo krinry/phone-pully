@@ -1,0 +1,9 @@
+[
+  {
+    "AllowedOrigins": ["https://YOUR_DASHBOARD_DOMAIN"],
+    "AllowedMethods": ["GET", "PUT", "HEAD"],
+    "AllowedHeaders": ["Content-Type", "Content-Length"],
+    "ExposeHeaders": ["ETag"],
+    "MaxAgeSeconds": 300
+  }
+]

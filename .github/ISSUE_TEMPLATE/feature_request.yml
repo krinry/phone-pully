@@ -1,0 +1,30 @@
+name: Feature Request
+description: Suggest a feature or improvement for Phone Pully
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - backend (Cloudflare Worker / D1 / R2 / DO)
+        - dashboard (React / Vite)
+        - android (Kotlin Agent)
+        - docs / deployment
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How would you like this to work?
+    validations:
+      required: true

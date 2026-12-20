@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Phone Pully Agent</string>
+    <string name="accessibility_service_label">Phone Pully Guardian Service</string>
+    <string name="accessibility_service_description">Monitors application foreground transitions and prevents unauthorized tampering with parental restrictions.</string>
+    <string name="device_admin_description">Enforces system-level parental control policies, app freezing, and tamper-resistant screen locking.</string>
+    <string name="vpn_service_label">Phone Pully DNS Guardian</string>
+    <string name="vpn_channel_name">DNS Guardian Service</string>
+    <string name="sync_channel_name">Parent Command Realtime Listener</string>
+</resources>

@@ -1,0 +1,10 @@
+{
+  "rules": [
+    {
+      "id": "expire-snapshots-1-day",
+      "enabled": true,
+      "conditions": { "prefix": "snapshots/" },
+      "deleteObjectsTransition": { "condition": { "type": "Age", "maxAge": 86400 } }
+    }
+  ]
+}

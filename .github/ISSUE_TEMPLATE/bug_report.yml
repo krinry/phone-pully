@@ -1,0 +1,43 @@
+name: Bug Report
+description: Report a bug in Phone Pully backend, dashboard, or Android agent
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! For **security vulnerabilities**, please use GitHub Security Advisories instead of a public issue.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - backend (Cloudflare Worker / D1 / R2 / DO)
+        - dashboard (React / Vite)
+        - android (Kotlin Agent)
+        - docs / deployment
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Android version, device model, browser, Node.js/Wrangler version (no secrets or device IDs!).
+      placeholder: "Android 14 / Chrome 131 / Node 22"

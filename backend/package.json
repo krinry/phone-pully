@@ -1,0 +1,27 @@
+{
+  "name": "phone-pully-backend",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker foundation for Phone Pully",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "python3 -m unittest discover -s tests -v",
+    "dry-run": "wrangler deploy --dry-run",
+    "deploy": "node scripts/deploy.mjs"
+  },
+  "dependencies": {
+    "aws4fetch": "^1.0.20",
+    "better-auth": "^1.7.31",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^5.0.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "miniflare": "5.20261216.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.176.0",
+    "ws": "^8.23.4"
+  },
+  "private": true,
+  "type": "module"
+}
